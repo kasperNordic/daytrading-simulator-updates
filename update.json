@@ -1,10 +1,10 @@
 {
-  "versionCode": 12,
-  "versionName": "6.0.0-alpha.3",
-  "apk": "https://raw.githubusercontent.com/kasperNordic/daytrading-simulator-updates/main/apk/DaytradingSimulator-6.0.0-alpha.3.apk",
-  "sha256": "d690a752789d8a3a7d4ec89d120eb0dfdb5c5446bd62f72267d830920b537702",
+  "versionCode": 14,
+  "versionName": "7.0.0-alpha.2",
+  "apk": "https://raw.githubusercontent.com/kasperNordic/daytrading-simulator-updates/main/apk/DaytradingSimulator-7.0.0-alpha.2.apk",
+  "sha256": "529bba9e843dc2161fe2f2fc4e7deb24568ca0c5d48d65810a201fd773943a65",
   "notes": {
-    "da": "Ny: Prøv i rummet før køb, Drømmesetup med 3 gemte designs, monitorarm og valg af skærmindhold, malede gulve i alle store kontorer, kompakt sprogvælger. Byggetilstand: ingen dobbelt-møbel ved flyt.",
-    "en": "New: try items in your room before buying, Dream setup with 3 saved designs, monitor arm and screen content choice, painted floors in all large offices, compact language picker. Build mode: no duplicate item while moving."
+    "da": "Byggetilstand gemmer nu flyttede møbler, roligere gang, bedre holdning, nyt hår til pigen, og hudfarve, øjenfarve og skofarve virker på 3D-figuren.",
+    "en": "Build mode now saves moved furniture, calmer walk, better posture, new hair for the girl, and skin, eye and shoe colour now work on the 3D character."
   }
 }
