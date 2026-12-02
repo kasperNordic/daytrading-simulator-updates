@@ -1,0 +1,10 @@
+{
+  "versionCode": 11,
+  "versionName": "6.0.0-alpha.2",
+  "apk": "https://raw.githubusercontent.com/kasperNordic/daytrading-simulator-updates/main/apk/DaytradingSimulator-6.0.0-alpha.2.apk",
+  "sha256": "aebb4f53484cd7924916f495a58627d7ae0e87d8395da0735d727dc4a01c48ac",
+  "notes": {
+    "da": "Opdatering i appen virker nu. Mandens krøllede og rodede hår vises også bagfra og fra siden.",
+    "en": "In-app updates now work. The man's curly and messy hair also shows from behind and the side."
+  }
+}
